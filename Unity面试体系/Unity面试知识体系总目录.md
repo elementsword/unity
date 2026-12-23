@@ -251,3 +251,4 @@ C#基础
 - [Unity Shader 入门（学习笔记）](Unity_Shader入门_学习笔记.md)：**状态：未理解（2026-12-22）**——Shader 是什么、渲染流程、最小 URP Shader、光照模型、高频概念、性能与面试题。
 - [Unity 灯光与粒子系统（学习笔记）](Unity_灯光与粒子系统_学习笔记.md)：**状态：没学过（2026-12-22）**——Light 点光源（type/color/intensity/range）与 ParticleSystem 的 main / emission / shape 模块。
 - [Unity Mesh 与 Renderer（学习笔记）](Unity_Mesh与Renderer_学习笔记.md)：**状态：没学过 / 待学（2026-12-22 整理）**——Mesh / MeshFilter / MeshRenderer / SkinnedMeshRenderer / Material / Shader / Texture 的关系，Mesh 数据、submesh、sharedMesh 与 mesh 的坑、视频推荐。
+- [Unity 渲染管线与 Mesh 概念（浅学笔记）](Unity_渲染管线与Mesh概念_学习笔记.md)：**状态：浅学（2026-12-23）**——Built-in / URP / HDRP / SRP 对比、必须知道的 Mesh 名词（顶点 / 三角形 / 法线 / UV / 切线）、渲染过程与光照概念。

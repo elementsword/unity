@@ -521,6 +521,7 @@
 - 【未理解 · 2026-12-22】Shader：见《Unity Shader 入门（学习笔记）》——Shader 是什么、渲染流程、最小 URP Shader、光照模型、高频概念、性能与面试题；HLSL 语法、顶点变换、光照公式还没消化。
 - 【没学过 · 2026-12-22】灯光与粒子系统：`Light`（`type`/`color`/`intensity`/`range`）与 `ParticleSystem`（`main` / `emission` / `shape` 模块，`main` 是 struct 属性但改字段会写回系统）；见《Unity 灯光与粒子系统（学习笔记）》。
 - 【没学过 · 2026-12-22】Mesh 与 Renderer：Mesh 数据（vertices / triangles / normals / uv…）、MeshFilter 持有 Mesh、MeshRenderer 用 Material 画、`sharedMesh` vs `mesh` / `sharedMaterial` vs `material`；视频推荐见《Unity Mesh 与 Renderer（学习笔记）》。
+- 【浅学 · 2026-12-23】渲染管线与 Mesh 概念：Built-in / URP / HDRP / SRP 的区别、顶点 = xyz 坐标、三角形 = 3 个顶点编号、法线 / 切线 / UV / submesh；见《Unity 渲染管线与 Mesh 概念（浅学笔记）》。
 
 ## 下一步计划
 
@@ -544,6 +545,7 @@
 
 ## 更新记录
 
+- 2026-12-23：新增《Unity 渲染管线与 Mesh 概念（浅学笔记）》（状态：浅学）——Built-in / URP / HDRP / SRP 对比表、Mesh 名词表、用数字讲三角形/索引、渲染过程与光照概念；总目录附录加链接，学习记录加【浅学 · 2026-12-23】一条。
 - 2026-12-22：新增《Unity Mesh 与 Renderer（学习笔记）》（状态：没学过 / 待学），记录 Mesh / MeshFilter / MeshRenderer / SkinnedMeshRenderer / Material / Shader / Texture 的关系、Mesh 数据、submesh、sharedMesh 与 mesh 的坑及视频推荐；总目录附录加链接、学习记录加【没学过】一条。
 - 2026-12-22：新增《Unity 灯光与粒子系统（学习笔记）》，标记「没学过」；总目录附录加链接，学习记录「需要复习」加【没学过】一条（Light 点光源、ParticleSystem 的 main/emission/shape 模块）。
 - 2026-12-22：用户确认 Terrain 概念差不多懂了：把《Unity 地形生成代码笔记》状态改为「概念基本理解（代码细节待复习）」，总目录附录同步；学习记录追加说明。
