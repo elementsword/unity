@@ -133,3 +133,7 @@ transform.Translate(direction * speed * Time.deltaTime);
 ## 面试回答模板
 
 > Unity 中 position 是世界坐标，localPosition 是相对父节点的局部坐标。向量长度可以表示距离，单位向量表示方向；点积常用于判断前后与夹角，叉积用于法线和左右方向。旋转内部通常使用 Quaternion，欧拉角更适合编辑和展示。Lerp 适合插值，MoveTowards 适合按最大步长移动，按秒运动需要结合 deltaTime。
+
+## 10. 四元数与万向节锁：专门学习笔记（未理解）
+
+四元数 / 万向节锁的直觉讲解、已验证的数值事实、未理解点和视频链接，见 `Unity_四元数与万向节锁_学习笔记.md`（状态：未理解，2026-12-22 标记）。

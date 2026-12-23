@@ -522,6 +522,7 @@
 - 【没学过 · 2026-12-22】灯光与粒子系统：`Light`（`type`/`color`/`intensity`/`range`）与 `ParticleSystem`（`main` / `emission` / `shape` 模块，`main` 是 struct 属性但改字段会写回系统）；见《Unity 灯光与粒子系统（学习笔记）》。
 - 【没学过 · 2026-12-22】Mesh 与 Renderer：Mesh 数据（vertices / triangles / normals / uv…）、MeshFilter 持有 Mesh、MeshRenderer 用 Material 画、`sharedMesh` vs `mesh` / `sharedMaterial` vs `material`；视频推荐见《Unity Mesh 与 Renderer（学习笔记）》。
 - 【浅学 · 2026-12-23】渲染管线与 Mesh 概念：Built-in / URP / HDRP / SRP 的区别、顶点 = xyz 坐标、三角形 = 3 个顶点编号、法线 / 切线 / UV / submesh；见《Unity 渲染管线与 Mesh 概念（浅学笔记）》。
+- 2026-12-23 文档整合：上面的 Shader 入门、Mesh 与 Renderer、渲染管线与 Mesh 概念 三篇学习笔记内容重复，已合并为《Unity 渲染基础（Mesh / Shader / 渲染管线）学习笔记》，旧三篇删除（状态仍是「浅学」）；另新增《Unity 学习状态看板》汇总各笔记状态与缺口专题。
 
 ## 下一步计划
 
@@ -545,6 +546,7 @@
 
 ## 更新记录
 
+- 2026-12-23：文档去重整理：把 Shader 入门 / Mesh 与 Renderer / 渲染管线与 Mesh 概念 三篇重复笔记合并为《Unity 渲染基础（Mesh / Shader / 渲染管线）学习笔记》，旧三篇删除；新增《Unity 学习状态看板》（笔记状态 / 缺口专题 / 下一步）；总目录附录更新、《坐标向量与四元数面试总结》加笔记链接、《灯光与粒子系统》配套链接改名。
 - 2026-12-23：新增《Unity 渲染管线与 Mesh 概念（浅学笔记）》（状态：浅学）——Built-in / URP / HDRP / SRP 对比表、Mesh 名词表、用数字讲三角形/索引、渲染过程与光照概念；总目录附录加链接，学习记录加【浅学 · 2026-12-23】一条。
 - 2026-12-22：新增《Unity Mesh 与 Renderer（学习笔记）》（状态：没学过 / 待学），记录 Mesh / MeshFilter / MeshRenderer / SkinnedMeshRenderer / Material / Shader / Texture 的关系、Mesh 数据、submesh、sharedMesh 与 mesh 的坑及视频推荐；总目录附录加链接、学习记录加【没学过】一条。
 - 2026-12-22：新增《Unity 灯光与粒子系统（学习笔记）》，标记「没学过」；总目录附录加链接，学习记录「需要复习」加【没学过】一条（Light 点光源、ParticleSystem 的 main/emission/shape 模块）。

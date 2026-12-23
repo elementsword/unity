@@ -245,10 +245,9 @@ C#基础
 
 ## 附录
 
+- [Unity 学习状态看板](Unity_学习状态看板.md)：一页总览所有学习笔记的状态（浅学 / 未理解 / 没学过）、缺口专题与下一步建议。
 - [Unity 名词速查（地形 / 资产 / 编辑器）](Unity_名词速查.md)：Terrain、TerrainData、TerrainLayer、Material、Shader、PPU、mipmap、SerializedObject、Undo 组等名词的一句话解释与常见坑。
 - [Unity 地形生成代码笔记](Unity_地形生成代码笔记.md)：TerrainGenerator 逐段理解——BuildHeights / FBM / blend / Lerp、BuildSplat 坡度与草岩权重、TerrainLayer 字段、法线贴图导入、可调参数与常见错误。**状态：Terrain 概念基本理解（2026-12-22）；代码细节待复习**。
 - [Unity 四元数与万向节锁（学习笔记）](Unity_四元数与万向节锁_学习笔记.md)：**状态：未理解（2026-12-22）**——已验证的数值事实、已会用 API、未想通的点、解释尝试与视频链接。
-- [Unity Shader 入门（学习笔记）](Unity_Shader入门_学习笔记.md)：**状态：未理解（2026-12-22）**——Shader 是什么、渲染流程、最小 URP Shader、光照模型、高频概念、性能与面试题。
+- [Unity 渲染基础（Mesh / Shader / 渲染管线）学习笔记](Unity_渲染基础_学习笔记.md)：**状态：浅学（2026-12-23 合并整理）**——把原来重复的 Shader / Mesh 与 Renderer / 渲染管线三篇合成一篇：管线对比、Mesh 名词、三角形与索引、最小 URP Shader、光照模型、渲染过程、性能与面试题。
 - [Unity 灯光与粒子系统（学习笔记）](Unity_灯光与粒子系统_学习笔记.md)：**状态：没学过（2026-12-22）**——Light 点光源（type/color/intensity/range）与 ParticleSystem 的 main / emission / shape 模块。
-- [Unity Mesh 与 Renderer（学习笔记）](Unity_Mesh与Renderer_学习笔记.md)：**状态：没学过 / 待学（2026-12-22 整理）**——Mesh / MeshFilter / MeshRenderer / SkinnedMeshRenderer / Material / Shader / Texture 的关系，Mesh 数据、submesh、sharedMesh 与 mesh 的坑、视频推荐。
-- [Unity 渲染管线与 Mesh 概念（浅学笔记）](Unity_渲染管线与Mesh概念_学习笔记.md)：**状态：浅学（2026-12-23）**——Built-in / URP / HDRP / SRP 对比、必须知道的 Mesh 名词（顶点 / 三角形 / 法线 / UV / 切线）、渲染过程与光照概念。

@@ -109,4 +109,4 @@ shape.radiusThickness = 0.05f;   // 发射厚度：0.05 = 只在圆周附近很�
 ## 5. 资料
 
 - Unity 手册：Light、ParticleSystem、ParticleSystem modules
-- 配套专题：`Unity渲染与性能优化面试总结.md`（灯光/Overdraw 性能）、`Unity_Shader入门_学习笔记.md`
+- 配套专题：`Unity渲染与性能优化面试总结.md`（灯光/Overdraw 性能）、`Unity_渲染基础_学习笔记.md`
